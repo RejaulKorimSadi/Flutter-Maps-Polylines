@@ -39,9 +39,9 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   Future<void> _loadCustomMarker() async {
-    _customIcon = await BitmapDescriptor.fromAssetImage(
+    _customIcon = await BitmapDescriptor.asset(
       const ImageConfiguration(size: Size(48, 48)),
-      "assets/me.png", // make sure this file exists in assets
+      "assets/Reja.jpg",
     );
   }
 
